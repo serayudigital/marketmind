@@ -1,0 +1,11 @@
+{
+  "families_file": "shared/knowledge/hooks.json",
+  "layer": "hooks",
+  "question": "What must the headline and first two lines carry?",
+  "rules": [
+    "Relevance before identity: the reader's problem opens, the company introduces itself after.",
+    "Specific beats clever: the workflow, the place, the deciding difference.",
+    "A number in a headline is a count the team can show, dated and consented.",
+    "Headlines tell the truth. A curiosity gap the page does not close fails validation."
+  ]
+}

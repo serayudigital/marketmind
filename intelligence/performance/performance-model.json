@@ -1,0 +1,16 @@
+{
+  "layer": "performance",
+  "metrics": [
+    "cost per lead and per customer by channel",
+    "conversion by funnel stage",
+    "unsubscribes and refunds beside every winner",
+    "score versus counted outcome"
+  ],
+  "question": "How are campaign counts read back as decisions?",
+  "rules": [
+    "Compare channels and campaigns to the team's own baseline, never to an invented benchmark.",
+    "Clicks without conversions beside them are vanity; conversions without refunds are half a story.",
+    "Attribution is a model: name which one a decision trusted, and what it cannot see.",
+    "Small samples are named small. One converting campaign is an anecdote with a budget."
+  ]
+}

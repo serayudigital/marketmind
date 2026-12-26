@@ -1,0 +1,167 @@
+{
+  "dimensions": [
+    {
+      "components": [
+        {
+          "criterion": "Audience segment named on evidence, not demographics alone.",
+          "id": "segment_named",
+          "weight": 40
+        },
+        {
+          "criterion": "Problem stated in the audience's own words.",
+          "id": "problem_words",
+          "weight": 35
+        },
+        {
+          "criterion": "Who this is not for is stated, so the wrong reader can leave.",
+          "id": "not_for",
+          "weight": 25
+        }
+      ],
+      "id": "audience",
+      "name": "Audience",
+      "summary": "The right reader, in their words, with the not-for named.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Category named in words buyers already use.",
+          "id": "category_clear",
+          "weight": 35
+        },
+        {
+          "criterion": "The difference is checkable, not an adjective.",
+          "id": "difference_checkable",
+          "weight": 40
+        },
+        {
+          "criterion": "Real alternatives named honestly, including doing nothing.",
+          "id": "alternative_honest",
+          "weight": 25
+        }
+      ],
+      "id": "positioning",
+      "name": "Positioning",
+      "summary": "A category buyers understand and a difference they can check.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Headline promises exactly what the piece delivers.",
+          "id": "headline_promise",
+          "weight": 40
+        },
+        {
+          "criterion": "Buyer words, short sentences, no slop.",
+          "id": "plain_words",
+          "weight": 35
+        },
+        {
+          "criterion": "One job and one call to action.",
+          "id": "one_job",
+          "weight": 25
+        }
+      ],
+      "id": "message",
+      "name": "Message",
+      "summary": "Headline promise kept, plain words, one job.",
+      "weight": 20
+    },
+    {
+      "components": [
+        {
+          "criterion": "Message matches the funnel stage and question asked.",
+          "id": "stage_match",
+          "weight": 40
+        },
+        {
+          "criterion": "One small next step is asked or confirmed.",
+          "id": "next_step",
+          "weight": 35
+        },
+        {
+          "criterion": "Price, effort and terms to start are visible.",
+          "id": "friction_named",
+          "weight": 25
+        }
+      ],
+      "id": "journey",
+      "name": "Journey",
+      "summary": "Staged to the reader's question, next step small.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Customers, logos and results are consented and dated.",
+          "id": "proof_consented",
+          "weight": 40
+        },
+        {
+          "criterion": "Affiliate, sponsored or referral interest disclosed in place.",
+          "id": "disclosure",
+          "weight": 30
+        },
+        {
+          "criterion": "What the offer does not do is said before signup.",
+          "id": "limits_named",
+          "weight": 30
+        }
+      ],
+      "id": "trust",
+      "name": "Trust",
+      "summary": "Proof consented, limits named, disclosure in place.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Budget or test bound stated before spend.",
+          "id": "budget_bounded",
+          "weight": 40
+        },
+        {
+          "criterion": "Cost per outcome read from own numbers, or flagged.",
+          "id": "cost_own",
+          "weight": 35
+        },
+        {
+          "criterion": "Stop condition written in advance, with an owner.",
+          "id": "kill_rule",
+          "weight": 25
+        }
+      ],
+      "id": "economics",
+      "name": "Economics",
+      "summary": "Spend bounded, kill rule written before the money moves.",
+      "weight": 10
+    },
+    {
+      "components": [
+        {
+          "criterion": "Compared to the team's own baseline, dated.",
+          "id": "baseline_own",
+          "weight": 40
+        },
+        {
+          "criterion": "The metric decides something named.",
+          "id": "metric_decision",
+          "weight": 35
+        },
+        {
+          "criterion": "Sample size stated; small samples named small.",
+          "id": "sample_honest",
+          "weight": 25
+        }
+      ],
+      "id": "measurement",
+      "name": "Measurement",
+      "summary": "Baseline own, metric tied to a decision, sample honest.",
+      "weight": 10
+    }
+  ],
+  "note": "Weights sum to 100 across dimensions and inside each dimension. Scores estimate quality against written criteria; they do not predict clicks, leads or sales.",
+  "version": 1
+}

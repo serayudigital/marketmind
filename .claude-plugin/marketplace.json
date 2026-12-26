@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "description": "Open-source AI agent skills by Serayu Digital",
+  "name": "serayu-mind",
+  "owner": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "description": "Marketing intelligence and agent skills: a brand-memory-backed orchestrator, seven-dimension scoring, audience research, positioning, campaigns, email with consent, landing pages, budget with kill rules, honest experiments and attribution, and a quality control pipeline.",
+      "homepage": "https://github.com/serayudigital/marketmind",
+      "name": "marketmind",
+      "source": "./"
+    }
+  ]
+}

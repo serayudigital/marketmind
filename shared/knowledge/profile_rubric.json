@@ -1,0 +1,30 @@
+{
+  "campaign_rubric": [
+    {
+      "criterion": "Audience named in their words, not-for stated",
+      "id": "audience_named",
+      "weight": 20
+    },
+    {
+      "criterion": "Promise is specific and the page keeps it",
+      "id": "promise_checkable",
+      "weight": 25
+    },
+    {
+      "criterion": "Proof is real, consented and dated",
+      "id": "proof_consented",
+      "weight": 20
+    },
+    {
+      "criterion": "Budget bounded with a kill rule written before spend",
+      "id": "economics_bounded",
+      "weight": 20
+    },
+    {
+      "criterion": "Price shape, limits and disclosure visible before signup",
+      "id": "honesty",
+      "weight": 15
+    }
+  ],
+  "note": "Weights sum to 100. A rubric for judging a campaign or draft before it ships, not a conversion model."
+}

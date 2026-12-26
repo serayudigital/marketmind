@@ -1,0 +1,15 @@
+{
+  "layer": "retention",
+  "question": "Why does a customer stay, renew and recommend?",
+  "rules": [
+    "Retention in marketing is the promise staying kept after signup.",
+    "Lifecycle messages serve the customer's next job, not the sender's calendar.",
+    "Expansion follows earned trust and a new named problem, never a quota looking for a home.",
+    "Trust decays silently: unanswered tickets, surprise renewals, price changes without warning."
+  ],
+  "signals": [
+    "renewals without a rescue discount",
+    "customers who can name the outcome in their own words",
+    "referrals that arrive unasked"
+  ]
+}

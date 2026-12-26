@@ -1,0 +1,35 @@
+{
+  "families": [
+    {
+      "example": "Why do stock counts break when the second warehouse opens?",
+      "id": "problem_question",
+      "pattern": "The reader's problem as a question they already ask"
+    },
+    {
+      "example": "Reconcile two warehouses on Friday, without the spreadsheet ritual",
+      "id": "specific_outcome",
+      "pattern": "A checkable outcome with its condition named, no invented number"
+    },
+    {
+      "example": "How multi-site distributors reconcile counts: the three checks",
+      "id": "how_to",
+      "pattern": "A bounded method the piece actually teaches"
+    },
+    {
+      "example": "Spreadsheet or stock system: where each one honestly wins",
+      "id": "honest_comparison",
+      "pattern": "Us versus the real alternative, including doing nothing"
+    },
+    {
+      "example": "The dispatch checklist our customers run before every truck leaves",
+      "id": "checklist_tool",
+      "pattern": "A useful artifact instead of a pitch"
+    },
+    {
+      "example": "A distributor your size cut recounts; here is the workflow",
+      "id": "peer_story",
+      "pattern": "A consented customer story, named and dated"
+    }
+  ],
+  "note": "Headline families, not formulas. A family earns its place from the team's own click data in shared/templates/hook-bank.md."
+}

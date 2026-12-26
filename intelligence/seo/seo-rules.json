@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "identity consistent everywhere",
+    "proof consented and dated",
+    "price story consistent",
+    "contact path honest",
+    "opt-out honored"
+  ],
+  "layer": "seo",
+  "question": "How is the offer found and checked before the first click?",
+  "rules": [
+    "Buyers research before they click: site, reviews and proof must agree with the campaign.",
+    "Content answers the question searched, in the words searched, or it is an ad in costume.",
+    "Case studies describe consented facts only; logos are permission, not decoration.",
+    "Pricing pages and campaigns tell the same price story, or the difference is explained."
+  ]
+}

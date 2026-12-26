@@ -1,0 +1,27 @@
+{
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "description": "Marketing intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for audience, positioning, message, journey and trust, market and audience research, positioning and messaging, funnel and campaign planning, email with consent, landing pages and CRO, budget with kill rules, honest experiments and attribution, and a quality control pipeline that runs before anything ships.",
+  "homepage": "https://github.com/serayudigital/marketmind",
+  "keywords": [
+    "marketing",
+    "positioning",
+    "campaigns",
+    "funnel",
+    "email-marketing",
+    "landing-pages",
+    "cro",
+    "content-marketing",
+    "attribution",
+    "experiments",
+    "budget",
+    "lifecycle",
+    "scoring"
+  ],
+  "license": "MIT",
+  "name": "marketmind",
+  "repository": "https://github.com/serayudigital/marketmind",
+  "version": "1.0.0"
+}

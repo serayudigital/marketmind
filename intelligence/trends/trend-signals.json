@@ -1,0 +1,14 @@
+{
+  "layer": "trends",
+  "question": "Which channels and topics are worth testing now, and how would we know without scraping?",
+  "rules": [
+    "Signals come from the team's own analytics, support queue, sales calls and public pages read by hand.",
+    "A trend is an observed shift in buyer questions, not a purchased intent score.",
+    "Timing decay is real: a topic everyone already covered is crowded, not urgent."
+  ],
+  "signals": [
+    "questions support and sales keep hearing",
+    "search terms already landing on the site",
+    "public changes the team observed and dated"
+  ]
+}
